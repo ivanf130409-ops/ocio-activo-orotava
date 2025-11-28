@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ocio Activo La Orotava</title>
+<style>
+ body { font-family: Arial, sans-serif; margin: 20px; }
+ h1, h2 { color: #2a4d8f; }
+ .menu { margin-bottom: 20px; }
+ .btn { display: inline-block; padding: 10px 15px; margin: 5px; background: #2a4d8f; color: white; text-decoration: none; border-radius: 6px; }
+ .listado { margin-top: 20px; }
+ .item { margin: 4px 0; }
+</style>
+</head>
+<body>
+
+<!-- BUSCADOR GENERAL -->
+<h2>Buscador</h2>
+<p>Buscar por zona o actividad:</p>
+<input type="text" id="buscador" placeholder="Escribe una zona o actividad..." style="padding:8px; width:60%; max-width:300px;" onkeyup="filtrar()" />
+
+<script>
+function filtrar() {
+  const texto = document.getElementById('buscador').value.toLowerCase();
+  const listas = document.querySelectorAll('ul li');
+  listas.forEach(item => {
+    const contenido = item.textContent.toLowerCase();
+    item.style.display = contenido.includes(texto) ? '' : 'none';
+  });
+}
+</script>
+
+<h1>Ocio Activo La Orotava</h1>
+<p>Selecciona cómo quieres buscar:</p>
+<div class="menu">
+ <a class="btn" href="#zonas">Buscar por zonas</a>
+ <a class="btn" href="#actividades">Buscar por actividades</a>
+</div>
+
+<h2 id="zonas">Zonas</h2>
+<ul>
+ <li>Aguamansa</li><li>Bebedero</li><li>Benijos</li><li>Chasna</li><li>Las Candias</li><li>Las Arenas</li>
+ <li>Dehesa Alta</li><li>Dehesa Baja</li><li>El Durazno</li><li>Los Gómez</li><li>Los Frontones</li>
+ <li>Las Cuevas</li><li>La Florida</li><li>Hacienda Perdida</li><li>La Luz</li><li>La Marzaga</li>
+ <li>Montijos</li><li>La Perdoma</li><li>Zona centro</li><li>Los Rechazos</li><li>Pinolere</li>
+ <li>Pino Alto</li><li>El Rincón</li><li>San Antonio</li><li>El Sauce</li><li>San Miguel</li>
+ <li>San Jerónimo</li>
+</ul>
+
+<h2 id="actividades">Actividades</h2>
+<ul>
+ <li>Atletismo</li><li>Baloncesto</li><li>Tenis</li><li>Pilates</li><li>Lucha canaria</li><li>Deportes de combate</li>
+ <li>Voleibol</li><li>Bádminton</li><li>Fútbol</li><li>Fútbol sala</li><li>Natación</li><li>Pádel</li>
+ <li>Gimnasios</li><li>Bola Canaria</li><li>Calistenia</li><li>Gimnasia</li><li>Crossfit</li><li>Balonmano</li>
+ <li>Danza</li><li>Senderismo</li><li>Mountain Bike</li><li>Descenso de Barrancos</li><li>Surf</li>
+ <li>Bodyboard</li><li>Voleiplaya</li><li>Escalada</li><li>Baile</li><li>Rugby</li><li>Otras</li>
+</ul>
+
+<h2>Instalaciones (Listado General)</h2>
+<ul>
+ <li>El Liceo</li><li>Campo Municipal La Florida</li><li>Parque Candelaria del Lomo</li><li>Polideportivo de Los Pinos</li><li>Polideportivo de Pinolere</li>
+ <li>Evolution Sport Center</li><li>Asociación de Vecinos Candelaria del Lomo</li><li>Plaza Camino de Chasna</li>
+ <li>Cancha Bebedero</li><li>Pabellon Municipal Celestino Hernandez</li><li>Cancha IES Villalba</li>
+ <li>Escuela Municipal de Música y Danza</li><li>Polideportivo Benjamín Alonso Padrón</li><li>Piscinas de los Salesianos</li>
+ <li>Nexoyoga</li><li>Cancha de San Miguel</li><li>Campo de Fútbol El Mayorazgo</li><li>Cancha La Torrita</li>
+ <li>Beats Fitness El Mayorazgo</li><li>Pabellón IES Rafael Arozarena</li><li>Parque Opuntia</li>
+ <li>Plaza Candelaria del Lomo</li><li>Cancha Benijos</li><li>Integral Pilates Kostia</li><li>Ozaru Performance</li>
+ <li>On Life Training</li><li>La Caldera</li><li>Harita Yoga</li><li>CEIP Victor Rodriguez Jimenez</li>
+ <li>Multideportes Taoro</li><li>CEIP Santo Tomás de Aquino</li><li>Krafwerk Fitness</li>
+ <li>Pabellón el Quiquirá</li><li>Cancha Polideportiva Los Salesianos</li><li>Universalgym</li>
+ <li>Más que Gofío Gimnasio</li><li>Cancha La Faniña</li><li>Asociación de vecinos Aguamansa</li>
+ <li>Orotava Training Center</li><li>Acropolis Gym</li><li>Centro de Usos Múltiples La Torrita</li>
+ <li>Polideportivo La Concepción</li><li>Colegio La Milagrosa</li><li>Estadio Municipal Los Cuartos</li>
+ <li>Macaronesia Fitness Studio</li><li>Crossfit La Orotava</li><li>Parque Carmenati</li>
+ <li>Campo de Fútbol la Cruz Santa</li><li>Parque del Dragón</li><li>Cancha Las Cuevas</li>
+ <li>Fitness Center RH</li><li>Profitness Tenerife</li><li>Campo Municipal La Perdoma</li>
+ <li>Plaza Pepita Jiménez</li><li>Escuela de Danza La Barca</li><li>Valhalla Contact</li>
+ <li>Cancha El Rincon</li><li>Skate Park El Mayorazgo</li><li>Pabellon Municipal Manuel de Falla</li>
+ <li>Electro Gym</li><li>CrossFit V173</li><li>Polideportivo Cañeño</li>
+ <li>Polideportivo CEIP San Agustín</li><li>Cancha Barriada San Antonio</li><li>La OrotavaCrossfit</li>
+ <li>CEIP Leoncio Estevez Luis</li><li>Polideportivo La Vera</li><li>Cancha Camino Chasna</li>
+ <li>CEIP La Luz</li><li>CEIP Santa Teresa de Jesús</li><li>Centro Cívico Cultural Los Cuartos</li>
+ <li>CEIP Benijos</li><li>Cancha La Cuesta La Perdoma</li><li>IES Manuel Gonzales Perez</li>
+ <li>CEIP Infanta Elena</li><li>Escuela de judo Joko Wakkare</li><li>Gimnasio V Box</li>
+</ul>
+
+
+<!-- BUSCADORES SEPARADOS -->
+<h2>Buscadores específicos</h2>
+
+<h3>Buscar solo Zonas</h3>
+<input type="text" id="buscadorZonas" placeholder="Buscar zonas..." style="padding:8px; width:60%; max-width:300px;" onkeyup="filtrarZonas()" />
+
+<h3>Buscar solo Actividades</h3>
+<input type="text" id="buscadorActividades" placeholder="Buscar actividades..." style="padding:8px; width:60%; max-width:300px;" onkeyup="filtrarActividades()" />
+
+<script>
+function filtrarZonas(){
+  const texto = document.getElementById('buscadorZonas').value.toLowerCase();
+  const zonas = document.querySelectorAll('#zonas + ul li');
+  zonas.forEach(item => {
+    const contenido = item.textContent.toLowerCase();
+    item.style.display = contenido.includes(texto) ? '' : 'none';
+  });
+}
+
+function filtrarActividades(){
+  const texto = document.getElementById('buscadorActividades').value.toLowerCase();
+  const actividades = document.querySelectorAll('#actividades + ul li');
+  actividades.forEach(item => {
+    const contenido = item.textContent.toLowerCase();
+    item.style.display = contenido.includes(texto) ? '' : 'none';
+  });
+}
+</script>
+
+<!-- BOTONES DE FILTRADO DINÁMICO -->
+<h2>Filtrado rápido</h2>
+<div id="filtros">
+ <button class="btn" onclick="mostrarZonas()">Mostrar solo zonas</button>
+ <button class="btn" onclick="mostrarActividades()">Mostrar solo actividades</button>
+ <button class="btn" onclick="mostrarTodo()">Mostrar todo</button>
+</div>
+
+<script>
+function mostrarZonas(){
+  document.querySelector('#zonas').scrollIntoView({behavior:'smooth'});
+}
+
+function mostrarActividades(){
+  document.querySelector('#actividades').scrollIntoView({behavior:'smooth'});
+}
+
+function mostrarTodo(){
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+</script>
+
+<!-- RESALTADO DE COINCIDENCIAS -->
+<script>
+function resaltarCoincidencias(texto, elemento){
+  const contenido = elemento.textContent;
+  const regex = new RegExp('('+texto+')', 'gi');
+  elemento.innerHTML = contenido.replace(regex, '<mark>$1</mark>');
+}
+
+document.getElementById('buscador').addEventListener('keyup', function(){
+  const texto = this.value.toLowerCase();
+  const items = document.querySelectorAll('ul li');
+  items.forEach(item => {
+    item.innerHTML = item.textContent;
+    if(texto && item.textContent.toLowerCase().includes(texto)){
+      resaltarCoincidencias(texto, item);
+    }
+  });
+});
+</script>
+
+<!-- BUSCADOR AVANZADO -->
+<h2>Buscador Avanzado (Zona + Actividad)</h2>
+<p>Escribe una zona y/o una actividad:</p>
+<input id="buscadorZonaAv" placeholder="Zona..." style="padding:8px; width:40%; max-width:250px;" />
+<input id="buscadorActAv" placeholder="Actividad..." style="padding:8px; width:40%; max-width:250px;" />
+<button class="btn" onclick="busquedaAvanzada()">Buscar</button>
+
+<script>
+function busquedaAvanzada(){
+  const zona = document.getElementById('buscadorZonaAv').value.toLowerCase();
+  const act = document.getElementById('buscadorActAv').value.toLowerCase();
+  const items = document.querySelectorAll('ul li');
+
+  items.forEach(item => {
+    const contenido = item.textContent.toLowerCase();
+    const coincideZona = zona ? contenido.includes(zona) : true;
+    const coincideAct = act ? contenido.includes(act) : true;
+    item.style.display = (coincideZona && coincideAct) ? '' : 'none';
+  });
+}
+</script>
+
+</body>
+</html>
